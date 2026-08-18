@@ -15,7 +15,7 @@ it a viable alternative to modern visual localization systems.
 > full app (UI, or buildable project), it's shared to
 > show the implementation of the pipeline itself. For the model training
 > and data pipeline behind the CV models used here, see
-> **[Aircraft Contrail Heading Detector](placeholder, CV training repo link)**.
+> **[Aircraft Contrail Heading Detector](https://github.com/JannesPohl/PublicAircraftContrailHeadingDetector)**.
 
 ---
 
@@ -241,4 +241,4 @@ anything beyond that.
 
 ## Related
 
-- CV model training and data pipeline: **[Aircraft Contrail Heading Detector](placeholder, CV training repo link)**
+- CV model training and data pipeline: **[Aircraft Contrail Heading Detector](https://github.com/JannesPohl/PublicAircraftContrailHeadingDetector)**
